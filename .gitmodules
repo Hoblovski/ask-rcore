@@ -1,0 +1,9 @@
+[submodule "codes/rCore-Tutorial-in-single-workspace"]
+	path = codes/rCore-Tutorial-in-single-workspace
+	url = https://github.com/YdrMaster/rCore-Tutorial-in-single-workspace.git
+[submodule "codes/rCore-Tutorial-v3"]
+	path = codes/rCore-Tutorial-v3
+	url = https://github.com/rcore-os/rCore-Tutorial-v3
+[submodule "docs/rCore-Tutorial-Book-v3"]
+	path = docs/rCore-Tutorial-Book-v3
+	url = https://github.com/rcore-os/rCore-Tutorial-Book-v3.git
